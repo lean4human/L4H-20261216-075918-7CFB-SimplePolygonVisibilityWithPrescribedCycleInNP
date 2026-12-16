@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-075918-7CFB-SimplePolygonVisibilityWithPrescribedCycleInNP",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c22eec15a54df2b3f2ccfe10df788bafd5cc5106d25cf2a9ab0bb3e6b030670e",
+      "source": {
+        "revision": "d19b7cd04f6593e828af46ef682aca298fe03630",
+        "path": "README.md",
+        "sha256": "d88191fd4b7a2803c7008c4bc84b940e44d895292f2255164a9847a918fa6269",
+        "authors": [
+          "Joseph S. B. Mitchell",
+          "Joseph O’Rourke"
+        ],
+        "locator": "Problem 17, Partial and Related Results, first sentence, simple polygons",
+        "prior_credit": "Joseph S. B. Mitchell and Joseph O’Rourke record this question in Problem 17 of Computational Geometry Column 42 and cite O’Rourke’s Column 18 for its status. The earliest proposer remains unverified."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does recognition of vertex visibility graphs of simple polygons with a given Hamiltonian boundary cycle belong to $\\mathrm{NP}$? Does a fixed deterministic polynomial time verifier accept some polynomial length binary certificate exactly when the given graph and cycle admit such a straight-sided realization?",
+          "title": "NP membership for simple polygon visibility with a prescribed boundary cycle",
+          "value": "Can a short certificate establish existence of a polygon for the given cycle and every specified visibility and nonvisibility?"
+        },
+        "zh": {
+          "statement": "给定哈密顿边界回路的简单多边形顶点可见图识别是否属于 $\\mathrm{NP}$？能否用同一个确定性多项式时间验证程序，使得存在被接受的多项式长度二进制证书，当且仅当图和指定回路有这样的直线边实现？",
+          "title": "给定边界回路的简单多边形可见图识别是否属于 NP",
+          "value": "能否用短证书验证存在一个多边形，同时实现指定回路、所有可见关系和不可见关系？"
+        }
+      }
+    }
+  }
 }
