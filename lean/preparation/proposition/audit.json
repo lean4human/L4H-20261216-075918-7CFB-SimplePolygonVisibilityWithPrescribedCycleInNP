@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A triangle is a valid complete graph and its boundary edges are visible by closed containment.",
+      "clause": "model",
+      "conclusion": "The second sentence keeps the prescribed cycle. A single verifier with polynomially bounded witnesses characterizes membership in NP. The witness can carry arbitrary binary data and need not encode coordinates. Page two of Gibson and coauthors records the distinction from pseudo-polygons.",
+      "definitions": "Closed straight segments between real points form the boundary and test visibility.",
+      "dependencies": "The matrix length is the square of the order. The bounded complement component and the boundary give the closed Jordan region.",
+      "hypotheses": "At least three vertices are required and all boundary cycle edges must be present.",
+      "nonvacuity": "Three noncollinear points joined along their three supporting lines give an explicit realization.",
+      "quantifiers": "One degree and verifier work for all valid inputs. The certificate may vary with the graph.",
+      "scope_and_credit": "Joseph S. B. Mitchell and Joseph O’Rourke record this question in Problem 17 of Computational Geometry Column 42 and cite O’Rourke’s Column 18 for its status. The earliest proposer remains unverified.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A triangle is a valid complete graph and its boundary edges are visible by closed containment.",
+      "clause": "certificate",
+      "conclusion": "The second sentence keeps the prescribed cycle. A single verifier with polynomially bounded witnesses characterizes membership in NP. The witness can carry arbitrary binary data and need not encode coordinates. Page two of Gibson and coauthors records the distinction from pseudo-polygons.",
+      "definitions": "The degree is uniform and the witness is a finite binary list.",
+      "dependencies": "The matrix length is the square of the order. The bounded complement component and the boundary give the closed Jordan region.",
+      "hypotheses": "At least three vertices are required and all boundary cycle edges must be present.",
+      "nonvacuity": "Three noncollinear points joined along their three supporting lines give an explicit realization.",
+      "quantifiers": "One degree and verifier work for all valid inputs. The certificate may vary with the graph.",
+      "scope_and_credit": "Joseph S. B. Mitchell and Joseph O’Rourke record this question in Problem 17 of Computational Geometry Column 42 and cite O’Rourke’s Column 18 for its status. The earliest proposer remains unverified.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A triangle is a valid complete graph and its boundary edges are visible by closed containment.",
+      "clause": "verifier",
+      "conclusion": "The second sentence keeps the prescribed cycle. A single verifier with polynomially bounded witnesses characterizes membership in NP. The witness can carry arbitrary binary data and need not encode coordinates. Page two of Gibson and coauthors records the distinction from pseudo-polygons.",
+      "definitions": "A separator distinguishes matrix bits from certificate bits.",
+      "dependencies": "The matrix length is the square of the order. The bounded complement component and the boundary give the closed Jordan region.",
+      "hypotheses": "At least three vertices are required and all boundary cycle edges must be present.",
+      "nonvacuity": "Three noncollinear points joined along their three supporting lines give an explicit realization.",
+      "quantifiers": "One degree and verifier work for all valid inputs. The certificate may vary with the graph.",
+      "scope_and_credit": "Joseph S. B. Mitchell and Joseph O’Rourke record this question in Problem 17 of Computational Geometry Column 42 and cite O’Rourke’s Column 18 for its status. The earliest proposer remains unverified.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A triangle is a valid complete graph and its boundary edges are visible by closed containment.",
+      "clause": "equivalence",
+      "conclusion": "The second sentence keeps the prescribed cycle. A single verifier with polynomially bounded witnesses characterizes membership in NP. The witness can carry arbitrary binary data and need not encode coordinates. Page two of Gibson and coauthors records the distinction from pseudo-polygons.",
+      "definitions": "Acceptance for some short witness is necessary and sufficient.",
+      "dependencies": "The matrix length is the square of the order. The bounded complement component and the boundary give the closed Jordan region.",
+      "hypotheses": "At least three vertices are required and all boundary cycle edges must be present.",
+      "nonvacuity": "Three noncollinear points joined along their three supporting lines give an explicit realization.",
+      "quantifiers": "One degree and verifier work for all valid inputs. The certificate may vary with the graph.",
+      "scope_and_credit": "Joseph S. B. Mitchell and Joseph O’Rourke record this question in Problem 17 of Computational Geometry Column 42 and cite O’Rourke’s Column 18 for its status. The earliest proposer remains unverified.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "862913eb423a40168559fd66980f9951d3e83d368f5f97648b6cc7610bccb300",
+  "repository": "lean4human/L4H-20261216-075918-7CFB-SimplePolygonVisibilityWithPrescribedCycleInNP",
+  "reviewer_operation": "site-review-_FJAuCqUqx9DbhZ-yBJZY0ftax5f-ZfJYxLbVY6NNPo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The second sentence keeps the prescribed cycle. A single verifier with polynomially bounded witnesses characterizes membership in NP. The witness can carry arbitrary binary data and need not encode coordinates. Page two of Gibson and coauthors records the distinction from pseudo-polygons.",
+  "source_digest": "d88191fd4b7a2803c7008c4bc84b940e44d895292f2255164a9847a918fa6269",
+  "target_id": "proposition"
+}
