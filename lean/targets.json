@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "c22eec15a54df2b3f2ccfe10df788bafd5cc5106d25cf2a9ab0bb3e6b030670e",
-      "source": {
-        "revision": "d19b7cd04f6593e828af46ef682aca298fe03630",
-        "path": "README.md",
-        "sha256": "d88191fd4b7a2803c7008c4bc84b940e44d895292f2255164a9847a918fa6269",
-        "authors": [
-          "Joseph S. B. Mitchell",
-          "Joseph O’Rourke"
-        ],
-        "locator": "Problem 17, Partial and Related Results, first sentence, simple polygons",
-        "prior_credit": "Joseph S. B. Mitchell and Joseph O’Rourke record this question in Problem 17 of Computational Geometry Column 42 and cite O’Rourke’s Column 18 for its status. The earliest proposer remains unverified."
-      },
       "reading": {
         "en": {
           "statement": "Does recognition of vertex visibility graphs of simple polygons with a given Hamiltonian boundary cycle belong to $\\mathrm{NP}$? Does a fixed deterministic polynomial time verifier accept some polynomial length binary certificate exactly when the given graph and cycle admit such a straight-sided realization?",
@@ -36,7 +23,44 @@
           "title": "给定边界回路的简单多边形可见图识别是否属于 NP",
           "value": "能否用短证书验证存在一个多边形，同时实现指定回路、所有可见关系和不可见关系？"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The minimum size is three. Intersections at common endpoints are allowed. A diagonal lying partly on the boundary remains visible.",
+        "correspondence": {
+          "conclusion": "One fixed polynomial time verifier and one exponent work for all sizes. On valid inputs an accepted witness within the length bound exists exactly for realizable instances.",
+          "correspondence": "The matrix word has square length, so its size can be recovered. Relabeling along the supplied cycle takes polynomial time. The two components off the Jordan curve are distinguished by boundedness in the coordinate box. Closed segments are tested point by point, and the biconditional also tests nonedges. A separator distinguishes the matrix from the witness. Raising the matrix length plus two to a fixed natural power dominates any polynomial certificate bound. A verifier can first enforce its own shorter bound. Matrix symmetry and the cyclic edges are checkable in polynomial time.",
+          "definitions": "Successors wrap modulo the vertex count. Each edge is a closed straight segment. The intersection test and injectivity make the boundary a simple closed curve.",
+          "hypotheses": "The order is part of the input. Relabel along it before writing out the adjacency matrix.",
+          "reviewer": "site-review-_FJAuCqUqx9DbhZ-yBJZY0ftax5f-ZfJYxLbVY6NNPo",
+          "scope": "The first clause refers to the straight-sided polygon and given boundary in the Statement. The second clause concerns the different pseudo-polygon model.",
+          "source_statement": "Does recognition of vertex visibility graphs of simple polygons with a given Hamiltonian boundary cycle belong to $\\mathrm{NP}$? Does a fixed deterministic polynomial time verifier accept some polynomial length binary certificate exactly when the given graph and cycle admit such a straight-sided realization?"
+        },
+        "dependencies": "Real coordinates, connected components and finite alphabet polynomial time machines.",
+        "domains": "Finite simple undirected graphs with a specified cyclic ordering forming a Hamiltonian cycle.",
+        "evidence": {
+          "audit_sha256": "333eb53e1b191f69136515adc841118dd4ae3ce890a9348da4ce342d7da95bbb",
+          "owner_pull_request": 1,
+          "proposal_sha256": "862913eb423a40168559fd66980f9951d3e83d368f5f97648b6cc7610bccb300"
+        },
+        "nonvacuity": "A triangle realizes the complete graph on three vertices.",
+        "preparer": "site-publication-d19b7cd04f6593e828af46ef682aca298fe03630",
+        "reviewer": "site-review-_FJAuCqUqx9DbhZ-yBJZY0ftax5f-ZfJYxLbVY6NNPo",
+        "source_sha256": "d88191fd4b7a2803c7008c4bc84b940e44d895292f2255164a9847a918fa6269",
+        "target_digest": "c22eec15a54df2b3f2ccfe10df788bafd5cc5106d25cf2a9ab0bb3e6b030670e"
+      },
+      "source": {
+        "authors": [
+          "Joseph S. B. Mitchell",
+          "Joseph O’Rourke"
+        ],
+        "locator": "Problem 17, Partial and Related Results, first sentence, simple polygons",
+        "path": "README.md",
+        "prior_credit": "Joseph S. B. Mitchell and Joseph O’Rourke record this question in Problem 17 of Computational Geometry Column 42 and cite O’Rourke’s Column 18 for its status. The earliest proposer remains unverified.",
+        "revision": "d19b7cd04f6593e828af46ef682aca298fe03630",
+        "sha256": "d88191fd4b7a2803c7008c4bc84b940e44d895292f2255164a9847a918fa6269"
+      },
+      "state": "ready",
+      "target_digest": "c22eec15a54df2b3f2ccfe10df788bafd5cc5106d25cf2a9ab0bb3e6b030670e"
     }
   }
 }
